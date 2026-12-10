@@ -16,8 +16,11 @@
 
         static void Main(string[] args)
         {
-            
-        }   
+            string pseudo = "";
+            string classe = "";
+            string serveur = "";
+            Tag(pseudo, classe, serveur);
+        }
     }
          
 }

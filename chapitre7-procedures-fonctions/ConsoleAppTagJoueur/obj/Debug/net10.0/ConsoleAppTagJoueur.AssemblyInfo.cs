@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleAppTagJoueur")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8209462c89d044e05c6514da42b130f17fe55d35")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43a99c0ff9fc894263a355bb3db268b49cc08f04")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleAppTagJoueur")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleAppTagJoueur")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
