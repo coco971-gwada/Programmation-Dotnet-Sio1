@@ -1,0 +1,16 @@
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\bin\Debug\net10.0\AfficherBlason.exe
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\bin\Debug\net10.0\AfficherBlason.deps.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\bin\Debug\net10.0\AfficherBlason.runtimeconfig.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\bin\Debug\net10.0\AfficherBlason.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\bin\Debug\net10.0\AfficherBlason.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.AssemblyInfoInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.AssemblyInfo.cs
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.csproj.CoreCompileInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.sourcelink.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\refint\AfficherBlason.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\AfficherBlason.genruntimeconfig.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\ref\AfficherBlason.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\AfficherBlason\obj\Debug\net10.0\Afficher.017B02AF.Up2Date

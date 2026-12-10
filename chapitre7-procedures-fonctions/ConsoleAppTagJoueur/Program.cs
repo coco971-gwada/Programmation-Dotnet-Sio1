@@ -39,9 +39,14 @@
             char initialeNom = nom[0];
             Console.WriteLine($"Blason du héros : [{initialePrenom}.{initialeNom}]");
         }
-        
 
-        
+        static void AfficherFiche(string pseudo, string classe, string serveur, int niveau)
+        {
+            Console.WriteLine("=================================");
+            Console.WriteLine("=================================");
+        }
+
+
     }
          
 }
