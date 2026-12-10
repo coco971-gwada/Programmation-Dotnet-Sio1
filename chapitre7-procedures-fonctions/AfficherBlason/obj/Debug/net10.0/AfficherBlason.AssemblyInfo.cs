@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AfficherBlason")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61eac16d01bec0248c1689961d4a3a9cf9866495")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+71c7d0e699ef5bbfd07669c8a9d20946c425dabe")]
 [assembly: System.Reflection.AssemblyProductAttribute("AfficherBlason")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AfficherBlason")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
