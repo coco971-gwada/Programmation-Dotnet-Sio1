@@ -1,0 +1,16 @@
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\bin\Debug\net10.0\ConsoleAppTagJoueur.exe
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\bin\Debug\net10.0\ConsoleAppTagJoueur.deps.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\bin\Debug\net10.0\ConsoleAppTagJoueur.runtimeconfig.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\bin\Debug\net10.0\ConsoleAppTagJoueur.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\bin\Debug\net10.0\ConsoleAppTagJoueur.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.AssemblyInfoInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.AssemblyInfo.cs
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.csproj.CoreCompileInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.sourcelink.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\refint\ConsoleAppTagJoueur.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleAppTagJoueur.genruntimeconfig.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ref\ConsoleAppTagJoueur.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppTagJoueur\obj\Debug\net10.0\ConsoleA.9D6267B3.Up2Date
