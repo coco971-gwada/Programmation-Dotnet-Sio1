@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QueteFonctions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ef03fdb5f9f9f53ab33007708f441b4eaccf8e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("QueteFonctions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QueteFonctions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

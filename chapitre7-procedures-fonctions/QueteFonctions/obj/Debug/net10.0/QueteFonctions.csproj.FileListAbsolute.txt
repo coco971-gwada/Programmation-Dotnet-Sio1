@@ -1,0 +1,16 @@
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.exe
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.deps.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.runtimeconfig.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\bin\Debug\net10.0\QueteFonctions.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.AssemblyInfoInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.AssemblyInfo.cs
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.csproj.CoreCompileInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.sourcelink.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\refint\QueteFonctions.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFonctions.genruntimeconfig.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\ref\QueteFonctions.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\QueteFonctions\obj\Debug\net10.0\QueteFon.52A76F04.Up2Date
