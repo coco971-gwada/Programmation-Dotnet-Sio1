@@ -1,0 +1,16 @@
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.AssemblyInfoInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.AssemblyInfo.cs
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.csproj.CoreCompileInputs.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.sourcelink.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\bin\Debug\net10.0\ConsoleAppPuissance4.exe
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\bin\Debug\net10.0\ConsoleAppPuissance4.deps.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\bin\Debug\net10.0\ConsoleAppPuissance4.runtimeconfig.json
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\bin\Debug\net10.0\ConsoleAppPuissance4.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\bin\Debug\net10.0\ConsoleAppPuissance4.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\refint\ConsoleAppPuissance4.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.pdb
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleAppPuissance4.genruntimeconfig.cache
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ref\ConsoleAppPuissance4.dll
+C:\Users\cquint\Documents\Programmation-Dotnet-Sio1\chapitre7-procedures-fonctions\ConsoleAppPuissance4\obj\Debug\net10.0\ConsoleA.E2CDC91E.Up2Date

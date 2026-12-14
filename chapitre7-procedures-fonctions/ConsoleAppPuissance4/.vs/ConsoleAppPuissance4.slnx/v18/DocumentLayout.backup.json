@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cquint\\Documents\\Programmation-Dotnet-Sio1\\chapitre7-procedures-fonctions\\ConsoleAppPuissance4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8CC4830-4B14-1BBA-F9C0-46C1A5EFB7B6}|ConsoleAppPuissance4.csproj|c:\\users\\cquint\\documents\\programmation-dotnet-sio1\\chapitre7-procedures-fonctions\\consoleapppuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8CC4830-4B14-1BBA-F9C0-46C1A5EFB7B6}|ConsoleAppPuissance4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cquint\\Documents\\Programmation-Dotnet-Sio1\\chapitre7-procedures-fonctions\\ConsoleAppPuissance4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\cquint\\Documents\\Programmation-Dotnet-Sio1\\chapitre7-procedures-fonctions\\ConsoleAppPuissance4\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:33:46.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
