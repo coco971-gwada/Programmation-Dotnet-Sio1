@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleAppPuissance4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e3bda17ef462cbcc1224c4ea1cd6268c80b059a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d32f9f93af31b08ff4830fc6ae75c4aa5d2abb2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleAppPuissance4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleAppPuissance4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

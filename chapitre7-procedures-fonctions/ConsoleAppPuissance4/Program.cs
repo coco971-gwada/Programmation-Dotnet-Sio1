@@ -4,33 +4,54 @@
     {
         static void NewGame(int[,] tab)
         {
-            int[,] gameTab = new int[6, 7];
-            for (int i = 0; i < gameTab.GetLength(0); i++)
+            
+            for (int i = 0; i < tab.GetLength(0); i++)
             {
-                for (int j = 0; j < gameTab.GetLength(1); j++)
+                for (int j = 0; j < tab.GetLength(1); j++)
                 {
-                    gameTab[i, j] = 0;
+                    tab[i, j] = 0;
                 }
             }
 
         }
-        static void PlayerToChar(int player)
+        static char PlayerToChar(int player)
         {
             if (player == 1)
             {
-                Console.Write("X");
+                return 'X';
             }
             else if (player == 2)
             {
-                Console.Write("O");
+                return 'O';
+            }
+            return ' ';
+        }
+        static void DisplayGame(int[,] tab)
+        {
+           
+            for (int i = 0; i < tab.GetLength(0); i++)
+            {
+                Console.WriteLine("+---+---+---+---+---+---+---+");
+
+                Console.Write("|");
+                for (int j = 0; j < tab.GetLength(1); j++)
+                {
+                    
+                    Console.Write(PlayerToChar(tab[i, j]) + "  |");
+                    
+
+                }
+            
+
+                Console.WriteLine();
             }
         }
-
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
             NewGame(gameTab);
-
+            gameTab[5, 0] = 1;
+            DisplayGame(gameTab);
 
         }
     }
