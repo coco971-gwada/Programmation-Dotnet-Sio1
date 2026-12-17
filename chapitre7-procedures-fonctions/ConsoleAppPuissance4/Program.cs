@@ -72,7 +72,7 @@
 
         static void PlayColumn(int[,] tab, int colonne, int player)
         {
-            for (int i = 0; i < tab.GetLength(1); i++)
+            for (int i = 5; 0 >= i; i--)
             {
                 if (tab[i,colonne] == 0)
                 {
@@ -81,11 +81,47 @@
                 }
             }
         }
-        /*static bool VerticalAlign(int[,] gameTab)
+        // Vérifie si 4 pions sont alignés verticalement
+        static bool VerticalAlign(int[,] gameTab)
+        {
+            for (int i =0; i < gameTab.GetLength(0); i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1); j++)
+                {
+                    if (gameTab[i,j]!=0 & gameTab[i, j] == gameTab[i + 1, j] & gameTab[i, j] == gameTab[i + 2, j] & gameTab[i, j] == gameTab[i + 3, j])
+                    {
+                        return true;
+                    }
+                }
+            }
+
+        }
+        // Vérifie si 4 pions sont alignés horizontalement 
+        static bool HorizontalAlign(int[,] gameTab) { 
+            for (int i = 0; i < gameTab.GetLength(0); i++)
+            {
+                for (int j = 0; j < gameTab.GetLength(1); j++)
+                {
+                    if (gameTab[i,j] != 0 & gameTab[i, j] == gameTab[i, j + 1] & gameTab[i, j] == gameTab[i, j + 2] & gameTab[i, j] == gameTab[i, j + 3])
+                    {
+                        return true;
+                    }
+                }
+            }
+
+
+        }
+        static bool DiagonaleDroiteAlign(int[,] gameTab)
         {
 
         }
-        static bool HorizontalAlign(int[,] gameTab) { }*/
+
+        static bool DiagonaleGaucheAlign(int[,] gameTab)
+        {
+
+        }
+
+
 
         static void Main(string[] args)
         {
@@ -97,8 +133,9 @@
             DisplayGame(gameTab);
             int Player = NextPlayer(1);
             Console.WriteLine(IsFull(gameTab, 0)    );
-            PlayColumn(gameTab, 0, Player);
-
+            PlayColumn(gameTab, 1, Player);
+            VerticalAlign(gameTab);
+            HorizontalAlign(gameTab);
 
             //player = NextPlayer(player); 
 
